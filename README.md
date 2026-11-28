@@ -4,6 +4,8 @@
 
 ## Играть
 
+**Готовые сборки** · [Windows x64](https://github.com/dartvaiderlord-code/meatshooter/raw/refs/heads/prototype-builds/Meatshooter-Windows-x64.zip) · [Linux x64](https://github.com/dartvaiderlord-code/meatshooter/raw/refs/heads/prototype-builds/Meatshooter-Linux-x64.zip) · [Скриншот матча](https://github.com/dartvaiderlord-code/meatshooter/blob/prototype-builds/Meatshooter-gameplay.png)
+
 В готовой сборке распакуйте архив и запустите Meatshooter. Для одиночной игры выберите два оружия, от нуля до шести ботов и нажмите **Начать дезматч**. Оба слота принимают любое оружие.
 
 Для игры по LAN один участник нажимает **Создать LAN**. Остальные выбирают ту же карту, вводят LAN-адрес ведущего и нажимают **Подключиться**. Адреса ведущего видны в меню Esc. Хост принимает до восьми сетевых клиентов на UDP 27940. На Windows разрешите игре доступ к частной сети. Матч и боты работают на машине ведущего.
